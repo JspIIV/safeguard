@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-27T20:19:54.409Z",
+  "safe": "MATCH",
+  "evm": {
+    "CourtGuard": {
+      "address": "0x8320DA5A3138D5A8d5106BA14721166a32D90ABE",
+      "match": true,
+      "immutables": [
+        "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+        "0xbdb591cddd787956a4fb17a8f4c325366525efd2"
+      ]
+    },
+    "TestUSD": {
+      "address": "0x8278Cce2CBCEa0aB5f6Ac9CcE9168c5F5Ccb7685",
+      "match": true,
+      "immutables": []
+    }
+  },
+  "court": {
+    "address": "0x3F656256e19053Bbe31E50b292e28b86533B3771",
+    "sha256": "2497294ec22f5b850808cac72dc1fc5f9114702bf45fe895324863b758885c9d",
+    "match": true
+  }
+}

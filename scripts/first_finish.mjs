@@ -1,0 +1,14 @@
+import { Contract, parseEther } from 'ethers';
+import fs from 'fs'; import path from 'path';
+import { wallet, guardAt, usdAt, landed, ROOT } from './court.mjs';
+import { safeTx, execAsOwner, SAFE_ABI } from './safe.mjs';
+const f = JSON.parse(fs.readFileSync(path.join(ROOT, 'results', 'first_case.json'), 'utf8'));
+const w = await wallet('pchg'); const guard = await guardAt(w); const usd = await usdAt(w);
+const v = await landed(guard, f.case);
+console.log('verdict on CourtGuard:', v);
+if (v !== 1) process.exit(1);
+const S = new Contract(f.safe, SAFE_ABI, w);
+const before = await usd.balanceOf(f.vendor);
+const t = safeTx({ to: usd.target, data: usd.interface.encodeFunctionData('transfer', [f.vendor, parseEther('20')]) });
+const rc = await (await execAsOwner(S, w.address, t)).wait();
+console.log('executed', rc.hash, 'vendor got', (await usd.balanceOf(f.vendor) - before) / 10n ** 18n, 'tUSD; case executed:', (await guard.caseCore(f.case)).executed);

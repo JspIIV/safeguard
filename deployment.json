@@ -1,0 +1,30 @@
+{
+  "network": "genlayer testnet bradbury phase 3",
+  "chain_id": 4221,
+  "deployer": "0xBdB591cDdd787956a4fB17a8f4C325366525EfD2",
+  "testusd": {
+    "address": "0x8278Cce2CBCEa0aB5f6Ac9CcE9168c5F5Ccb7685",
+    "tx": "0xb8a3382239df954931ba0423fa01e71ad2b8174b6d0b2fd7c036ee85003c2949"
+  },
+  "courtguard": {
+    "address": "0x8320DA5A3138D5A8d5106BA14721166a32D90ABE",
+    "tx": "0x3cc8565766c77762db9dac02ab17276bdf8e18c73988026a523ccf378f18793a"
+  },
+  "court": {
+    "address": "0x3F656256e19053Bbe31E50b292e28b86533B3771",
+    "tx": "0x0aadf48e0db9619dc9dd629bc34264f4f5961fa875e273e8300ff85ab01eeac7",
+    "deployed_at": "2026-11-27T19:47:30.102Z"
+  },
+  "wired": true,
+  "explorer": {
+    "court": "https://scan.bradbury.genlayer.com/address/0x3F656256e19053Bbe31E50b292e28b86533B3771",
+    "chain": "https://scan.testnet-chain.genlayer.com/address/0x8320DA5A3138D5A8d5106BA14721166a32D90ABE"
+  },
+  "safe": {
+    "version": "1.5.0",
+    "singletonL2": "0xEdd160fEBBD92E350D4D398fb636302fccd67C7e",
+    "factory": "0x14F2982D601c9458F93bd70B218933A6f8165e7b",
+    "fallbackHandler": "0x3EfCBb83A4A7AfcB4F68D501E2c2203a38be77f4",
+    "multiSendCallOnly": "0xA83c336B20401Af773B6219BA5027174338D1836"
+  }
+}

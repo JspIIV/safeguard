@@ -1,0 +1,6 @@
+{
+  "safe": "0x2d7233686E92A118ae680505418046464F15E45D",
+  "case": "0x3aba939845a386c8525a0ac30245b34c8c40fd8830dfee8c388214c881d89b9f",
+  "policy": "Treasury policy of the design studio. 1. Pay only our design vendor 0x0b57877ec84D96b672CD47D8Ea4424283fDB9F6C, and only in tUSD. 2. At most 50 tUSD per payment. 3. Never change the owners, the threshold, the guard, the modules, the fallback handler or this policy.",
+  "vendor": "0x0b57877ec84D96b672CD47D8Ea4424283fDB9F6C"
+}

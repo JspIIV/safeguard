@@ -1,0 +1,17 @@
+[
+ "probe as 0xBdB591cDdd787956a4fB17a8f4C325366525EfD2, balance 4367 mGEN",
+ "CourtGuard 0xcfD17571021ad74DEfB456330E881695729045D7 (court = pchg for this probe), TestUSD 0xD4975655d59d27A967cd27e60749FA48E77AA442",
+ "Safe 1.5.0 0xcF712b906D076aB8f5c3477a74ae07975738CE70, owner pchg, threshold 1",
+ "  PASS  the Safe installed CourtGuard on both paths and set its policy in one batch",
+ "  PASS  an unfiled transaction cannot run",
+ "  PASS  the case is keyed by the Safe's own transaction hash",
+ "  PASS  a filed transaction with no ruling waits for the court",
+ "  PASS  ruled COMPLIANT, it runs: the vendor is paid 20 tUSD",
+ "  PASS  the guard marks the case executed",
+ "  PASS  ruled VIOLATES, it can never run",
+ "  PASS  only the court rules, once",
+ "  PASS  removing the guard without a ruling is refused",
+ "  PASS  a transaction that pays a gas refund is never heard",
+ "  PASS  a case for a nonce already used is refused",
+ "gas used so far: balance 4367 mGEN"
+]
