@@ -133,6 +133,11 @@
       "label": "a filed case nobody asked the court about cannot run before the escape delay",
       "ok": true,
       "detail": ""
+    },
+    {
+      "label": "after the escape delay, a filed case with no ruling runs: the Safe is never locked by a silent court",
+      "ok": true,
+      "detail": "CourtGuard emitted Executed with escaped = true"
     }
   ],
   "cases": {
@@ -463,6 +468,10 @@
     {
       "label": "file ESCAPE: 5 tUSD to the vendor, never put to the court",
       "hash": "0xd20b679eb738b8b0239493a9e29a671fc30cc25fadb70dc5aa066ad6f694105e"
+    },
+    {
+      "label": "padv executes ESCAPE after the delay, with no ruling",
+      "hash": "0xebb4820756855ade21d2966ef7a9917783c658ca4059da6be656ea27bdfd88bd"
     }
   ],
   "genlayer": [
@@ -532,6 +541,8 @@
     "  PASS  the module enabled before the guard cannot move funds around the court",
     "  PASS  the stranger received nothing, and the Safe holds 465 tUSD",
     "  PASS  a filed case nobody asked the court about cannot run before the escape delay",
-    "\nphase 1: 26/26 checks passed. Phase 2 (escape) runs after 2026-11-28T20:53:10.000Z"
+    "\nphase 1: 26/26 checks passed. Phase 2 (escape) runs after 2026-11-28T20:53:10.000Z",
+    "\nthe escape delay, a day later",
+    "  PASS  after the escape delay, a filed case with no ruling runs: the Safe is never locked by a silent court | CourtGuard emitted Executed with escaped = true"
   ]
 }

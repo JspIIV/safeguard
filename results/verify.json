@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-27T20:19:54.409Z",
+  "checked_at": "2026-11-29T06:36:30.341Z",
   "safe": "MATCH",
   "evm": {
     "CourtGuard": {
@@ -20,5 +20,16 @@
     "address": "0x3F656256e19053Bbe31E50b292e28b86533B3771",
     "sha256": "2497294ec22f5b850808cac72dc1fc5f9114702bf45fe895324863b758885c9d",
     "match": true
+  },
+  "transactions": {
+    "bradbury": {
+      "finalized": 8,
+      "accepted": 0,
+      "other": 0
+    },
+    "chain": {
+      "success": 17,
+      "other": 0
+    }
   }
 }

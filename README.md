@@ -106,7 +106,9 @@ that its payee is not written in the policy. Every verdict reached CourtGuard fr
 finality, matching the ruling. Around them: a transaction never filed cannot run (`NotFiled`); one paying a gas refund
 is never heard (`RefundNotHeard`); the module enabled before the guard cannot move funds (`ModulesRefused`); the
 stranger received nothing and the Safe holds exactly 465 tUSD; and a filed case nobody asked the court about cannot run
-before the escape delay (`NotRuledYet`). **26 of 26 checks pass.** The escape itself, a day later, is phase 2.
+before the escape delay (`NotRuledYet`).
+
+**Phase 2, a day later:** that same case, filed [`0xd20b679e`](https://scan.testnet-chain.genlayer.com/tx/0xd20b679eb738b8b0239493a9e29a671fc30cc25fadb70dc5aa066ad6f694105e) and never put to the court, ran once the escape delay had passed [`0xebb48207`](https://scan.testnet-chain.genlayer.com/tx/0xebb4820756855ade21d2966ef7a9917783c658ca4059da6be656ea27bdfd88bd), and CourtGuard recorded it as escaped: a silent court never locks the Safe. **27 of 27 checks pass.**
 
 `node scripts/verify.mjs` needs no keys: Safe's five contracts, CourtGuard (with its immutable deployer checked) and
 TestUSD match GenLayer Chain byte for byte, the court's source matches Bradbury, and every transaction above is read
