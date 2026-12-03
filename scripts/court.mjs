@@ -9,9 +9,11 @@ export const ROOT = path.join(path.dirname(url.fileURLToPath(import.meta.url)), 
 export const dep = JSON.parse(fs.readFileSync(path.join(ROOT, 'deployment.json'), 'utf8'));
 export const provider = new JsonRpcProvider('https://rpc.testnet-chain.genlayer.com', 4221);
 const KS = path.join(os.homedir(), '.genlayer', 'keystores');
-const PW = { pchg: process.env.PCHG || 'roster-test-chg-2026', padv: process.env.PADV || 'placard-test-adv-2026', ppub: process.env.PPUB || 'placard-test-pub-2026' };
+// Keystore passwords come from the environment (PCHG, PADV, PPUB); none is written here.
+const PW = { pchg: process.env.PCHG, padv: process.env.PADV, ppub: process.env.PPUB };
 
 export async function wallet(name) {
+  if (!PW[name]) throw new Error(`set ${name.toUpperCase()} to the ${name} keystore password`);
   return (await Wallet.fromEncryptedJson(fs.readFileSync(path.join(KS, name + '.json'), 'utf8'), PW[name])).connect(provider);
 }
 export async function guardAt(signer) {

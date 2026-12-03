@@ -8,7 +8,7 @@ import { createSafe, installBatch, safeTx, execAsOwner, slotAddress, GUARD_SLOT,
 
 const ROOT = path.join(path.dirname(url.fileURLToPath(import.meta.url)), '..');
 const provider = new JsonRpcProvider('https://rpc.testnet-chain.genlayer.com', 4221);
-const w = (await Wallet.fromEncryptedJson(fs.readFileSync(path.join(os.homedir(), '.genlayer', 'keystores', 'pchg.json'), 'utf8'), process.env.PCHG || 'roster-test-chg-2026')).connect(provider);
+const w = (await Wallet.fromEncryptedJson(fs.readFileSync(path.join(os.homedir(), '.genlayer', 'keystores', 'pchg.json'), 'utf8'), process.env.PCHG)).connect(provider);
 const OUT = path.join(ROOT, 'results', 'probe_guard.json');
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 const log = [];
